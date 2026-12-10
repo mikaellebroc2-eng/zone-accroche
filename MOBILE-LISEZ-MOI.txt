@@ -1,0 +1,30 @@
+ZONE D'ACCROCHE SUR TÉLÉPHONE (sans Claude)
+
+Principe : le même outil, mais hébergé gratuitement sur Internet. Vous ouvrez un lien sur votre
+téléphone, vous tapez le nom de l'action, le graphique avec le point d'entrée s'affiche.
+À faire une seule fois, depuis le PC (environ 10 minutes).
+
+1. Créer un compte gratuit sur github.com (si vous n'en avez pas).
+2. Créer un dépôt : bouton "New repository", nom : zone-accroche. Choisir "Public" (ou "Private"),
+   puis "Create repository".
+3. Cliquer sur "uploading an existing file" et glisser les 5 fichiers de ce dossier "mobile" :
+   app.py, graphique.py, zone_accroche.py, requirements.txt (et ce fichier si vous voulez).
+   Puis "Commit changes".
+4. Aller sur share.streamlit.io, se connecter avec le compte GitHub, cliquer sur "Create app" :
+   - Repository : zone-accroche
+   - Branch : main
+   - Main file path : app.py
+   puis "Deploy". Le premier démarrage prend 2 à 3 minutes.
+5. Vous obtenez un lien (xxxx.streamlit.app). Ouvrez-le sur le téléphone.
+   Pour avoir une icône : menu du navigateur > "Ajouter à l'écran d'accueil".
+
+UTILISATION
+Taper le nom (Schneider, Vallourec, bitcoin, QLD...), choisir le bon résultat dans la liste,
+lire le statut et le point d'entrée, regarder le graphique.
+
+POINTS D'ATTENTION
+- Le lien est public par défaut : toute personne qui l'a peut s'en servir. L'application ne contient
+  aucune donnée personnelle. Pour la restreindre, voir le réglage de partage de l'app sur Streamlit.
+- Yahoo limite parfois les serveurs gratuits : en cas d'erreur "Too Many Requests", réessayer plus tard.
+- Le niveau peut différer de quelques % de TradingView : à recouper sur un titre.
+- Outil d'analyse technique : il donne des niveaux, pas un conseil d'achat.
